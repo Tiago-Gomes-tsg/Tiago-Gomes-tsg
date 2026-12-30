@@ -27,6 +27,10 @@ Sistema de agendamento online para barbearias, estúdios de tatuagem e salões. 
 
 `Python` `Django` `JavaScript`
 
+<a href="https://www.fluxocorte.com.br">
+  <img src="assets/fluxocorte-telas.svg" width="100%" alt="Telas do FluxoCorte com dados de exemplo: página inicial, agenda do dia, lembretes, finanças e desempenho da equipe" />
+</a>
+
 ### [PriceScout](https://github.com/Tiago-Gomes-tsg/PriceScout)
 
 Coleta preços no Mercado Livre, na Kabum e na Terabyte e classifica as ofertas cruzando menor preço e maior desconto. O painel web está em desenvolvimento.
